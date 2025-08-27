@@ -1,0 +1,22 @@
+{
+  "Asharib": {
+    "msisdn": "923212558027",
+    "pref": "voice"
+  },
+  "Fahad": {
+    "msisdn": "923463248880",
+    "pref": "text"
+  },
+  "Arif": {
+    "msisdn": "923082166577",
+    "pref": "auto"
+  },
+  "Wahab": {
+    "msisdn": "923371288430",
+    "pref": "text"
+  },
+  "Aman": {
+    "msisdn": "923112396153",
+    "pref": "auto"
+  }
+}
